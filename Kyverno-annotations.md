@@ -28,8 +28,7 @@ These annotations Kyverno uses internally for some logic.
 * pod-policies.kyverno.io/autogen-controllers
   * Sets the Kubernetes controllers which should be applied to the rule. See the [documentation](https://kyverno.io/docs/writing-policies/autogen/) for details.
 
+## Future Annotations
 
-Needed annotations:
-
-* metadata/labels/tags
+* metadata/labels/tags/subject
   * For tagging purposes in future
