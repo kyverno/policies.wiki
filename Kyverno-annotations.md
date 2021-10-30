@@ -23,7 +23,7 @@ These annotations are used to classify sample policies primarily for use by the 
   * Version(s) of Kyverno against which the policy should work.
 
 * kyverno.io/kubernetes-version
-  * Version(s) of Kubernetes against which the policy should work. Value should ideally be a range of versions no more than two prior (ex., 1.19-1.21).
+  * Version(s) of Kubernetes against which the policy should work. Value should ideally be a range of versions no more than two prior (ex., 1.19-1.21) and must be enclosed in quotes.
 
 ## Policy Report Annotations
 
