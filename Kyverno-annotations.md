@@ -19,6 +19,12 @@ These annotations are used to classify sample policies primarily for use by the 
 * policies.kyverno.io/description
   * Description of the policy. Should state two things: 1) Why such a policy is valuable and 2) what this specific policy does.
 
+* kyverno.io/kyverno-version
+  * Version(s) of Kyverno against which the policy should work.
+
+* kyverno.io/kubernetes-version
+  * Version(s) of Kubernetes against which the policy should work. Value should ideally be a range of versions no more than two prior (ex., 1.19-1.21).
+
 ## Policy Report Annotations
 
 * policies.kyverno.io/severity
