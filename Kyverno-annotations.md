@@ -10,6 +10,9 @@ These annotations are used to classify sample policies primarily for use by the 
 * policies.kyverno.io/category
   * Category the policy fits in. Unless the policy applies to a community or "external" Kubernetes project, use `other`.
 
+* policies.kyverno.io/scored
+  * Controls whether violations of rules in the policy are scored as either `error` (default behavior) or `warn` (if set to `"false"`).
+
 * policies.kyverno.io/subject
   * The focus of the policy. For example, `Pod` or `Ingress` or a CustomResource like `ClusterIssuer`. The subject is the "thing" on which the policy operates. For multiple, use a comma-separated string like `Pod, Deployment`.
 
